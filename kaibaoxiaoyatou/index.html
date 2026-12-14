@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开鲍小丫头_开鲍小丫头品牌故事_开鲍小丫头生活方式</title>
+<meta name="description" content="开鲍小丫头是一个以鲜活鲍鱼与少女心意为核心的品牌官网，讲述开鲍小丫头的品牌故事、招牌产品、食材溯源与线下体验，邀你一起把日常开成一枚好鲍。">
+<meta name="keywords" content="开鲍小丫头,开鲍小丫头品牌,开鲍小丫头产品,开鲍小丫头故事,开鲍小丫头生活方式">
+<meta name="author" content="开鲍小丫头">
+<meta name="theme-color" content="#0F4C5C">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.kaibaoxiaoyatou.example/">
+<style>
+:root{
+  --brand:#0F4C5C;
+  --brand-2:#12776E;
+  --accent:#E9A13B;
+  --accent-soft:#FBE7C6;
+  --ink:#14252B;
+  --ink-soft:#4A5E64;
+  --line:#DCE6E5;
+  --bg:#F4F8F7;
+  --card:#FFFFFF;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(15,76,92,.10);
+  --shadow-lg:0 18px 48px rgba(15,76,92,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--brand);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#231a05;padding:.6em 1em;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.8em 1.5em;border-radius:999px;font-size:1rem;font-weight:600;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+  font-family:inherit;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.btn-accent{background:var(--accent);color:#2A1C02;}
+.btn-accent:hover{background:#F0B25C;color:#2A1C02;}
+.btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.04em;}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--accent) 0 38%,var(--brand-2) 39% 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;color:var(--brand);
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+.main-nav a{
+  display:block;padding:.5em .8em;border-radius:999px;color:var(--ink-soft);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.header-cta{display:inline-flex;}
+@media (max-width:900px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(15,76,92,.08);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1.2rem;gap:.15rem;}
+  .main-nav a{padding:.75em 1em;}
+  .header-cta{display:none;}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0F4C5C 0%,#12776E 58%,#1E8C7C 100%);
+  color:#EAF5F3;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-14vw;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(233,161,59,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.02em;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#D7E9E6;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);border:3px solid rgba(255,255,255,.22);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);color:var(--brand);
+  border-radius:999px;padding:.45em 1em;font-size:.85rem;font-weight:600;box-shadow:var(--shadow);
+}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.5rem);margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2;}
+.hero-stats span{font-size:.88rem;color:#C6DEDA;}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:clamp(1.6rem,3vw,2.4rem);}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);position:relative;padding-left:.75em;}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.16em;bottom:.16em;width:6px;border-radius:6px;
+  background:linear-gradient(var(--accent),var(--brand-2));
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5em;}
+.bg-white{background:#fff;}
+.bg-soft{background:linear-gradient(180deg,#EAF3F1,#F4F8F7);}
+
+/* ===== Story ===== */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.story-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.story-grid img{aspect-ratio:5/4;object-fit:cover;width:100%;transition:transform .6s ease;}
+.story-grid figure:hover img{transform:scale(1.03);}
+.story-list{list-style:none;padding:0;display:grid;gap:.9rem;margin-top:1.2rem;}
+.story-list li{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);
+  border-radius:12px;padding:.85rem 1.1rem;box-shadow:0 3px 10px rgba(15,76,92,.05);
+}
+.story-list strong{color:var(--brand);}
+@media (max-width:820px){.story-grid{grid-template-columns:1fr;}}
+
+/* ===== Feature cards ===== */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;box-shadow:0 4px 14px rgba(15,76,92,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#B7D6D1;}
+.card .icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-size:1.3rem;font-weight:800;margin-bottom:.9rem;
+}
+.card h3{font-size:1.12rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8rem;}
+.card .tag{margin-top:auto;font-size:.8rem;color:var(--brand-2);font-weight:600;letter-spacing:.05em;}
+
+/* ===== Products ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.5em 1.1em;font-size:.9rem;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.product figure{margin:0;overflow:hidden;}
+.product img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+.product:hover img{transform:scale(1.05);}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.product-body h3{font-size:1.08rem;margin-bottom:.35em;}
+.product-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem;}
+.product-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;}
+.price{color:var(--accent);font-weight:800;font-size:1.05rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.4em .9em;cursor:pointer;font-size:.85rem;
+  color:var(--ink-soft);font-family:inherit;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8A5608;font-weight:700;}
+.like-btn .heart{font-size:1rem;line-height:1;}
+.no-result{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none;}
+.no-result.show{display:block;}
+
+/* ===== Timeline / News ===== */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--brand-2));border-radius:2px;}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.45em;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.06em;margin-bottom:.15em;}
+.timeline h3{font-size:1.05rem;margin-bottom:.25em;}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .2s ease;}
+.faq-item:hover{box-shadow:0 6px 18px rgba(15,76,92,.08);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .arrow{transition:transform .25s ease;color:var(--accent);font-weight:800;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:320px;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* ===== Visit / CTA ===== */
+.visit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:stretch;}
+.visit-card{
+  background:#fff;border-radius:var(--radius);padding:clamp(1.4rem,3vw,2rem);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.visit-card h3{font-size:1.2rem;}
+.visit-info{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.visit-info li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft);}
+.visit-info b{color:var(--brand);flex:0 0 5em;}
+.visit-figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:240px;}
+.visit-figure img{height:100%;width:100%;object-fit:cover;}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--brand);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);z-index:200;transition:transform .32s ease;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+@media (max-width:820px){.visit-grid{grid-template-columns:1fr;}}
+
+/* ===== Newsletter ===== */
+.newsletter{
+  background:linear-gradient(135deg,#0F4C5C,#12776E 70%,#199180);color:#EAF5F3;
+  border-radius:26px;padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.newsletter h2{color:#fff;}
+.newsletter p{color:#CBE4DF;max-width:44em;margin:0 auto 1.4rem;}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.sub-form input{
+  padding:.85em 1.2em;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:1rem;min-width:min(320px,80vw);
+  font-family:inherit;
+}
+.sub-form input::placeholder{color:#B8D6D0;}
+.sub-form input:focus{outline:3px solid var(--accent);outline-offset:2px;background:rgba(255,255,255,.2);}
+.sub-note{font-size:.8rem;color:#A9CAC4;margin-top:.9rem;}
+
+/* ===== Footer ===== */
+.site-footer{background:#0B333B;color:#B9D3CE;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#B9D3CE;}
+.site-footer a:hover{color:var(--accent);}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;font-size:.82rem;color:#8FB3AD;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* ===== Back to top ===== */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;z-index:150;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.back-top:hover{background:var(--brand-2);}
+.back-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* ===== Modal ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,38,45,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{margin-bottom:.5rem;}
+.modal p{color:var(--ink-soft);font-size:.95rem;}
+.modal-close{margin-top:1rem;}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="开鲍小丫头首页">
+      <span class="logo-mark" aria-hidden="true">鲍</span>
+      开鲍小丫头
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#spirit">小丫头精神</a></li>
+        <li><a href="#products">招牌产品</a></li>
+        <li><a href="#news">鲜事动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#visit">到店体验</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta btn btn-accent" href="#visit">预约到店</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Kaibao Little Girl · 鲜鲍生活品牌</span>
+        <h1 id="hero-title">开鲍小丫头，把一枚好鲍<em>开</em>成日常的小欢喜</h1>
+        <p class="lead">开鲍小丫头从一片潮间带出发，用最朴素的耐心对待每一只鲍鱼。我们相信，鲜味不需要喧哗，只要有人愿意慢慢开、细细煮，就会在餐桌上开出花来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#products">看招牌鲜鲍</a>
+          <a class="btn btn-ghost" href="#story" style="color:#EAF5F3;border-color:rgba(255,255,255,.5)">读品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>海上养殖经验</span></div>
+          <div><b>36 小时</b><span>从海到餐桌</span></div>
+          <div><b>8.6 万</b><span>位小丫头朋友</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=900&q=70" alt="开鲍小丫头品牌主视觉：清晨海边的鲜活鲍鱼与海草" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">清晨五点 · 第一笼鲜鲍上岸</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" class="bg-white" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="story-title">开鲍小丫头，从一位海边女孩的清晨开始</h2>
+        <p>品牌的名字来自海边一句家常话——把鲍鱼开好，是件小姑娘也能做仔细的手艺。开鲍小丫头就这样长成了一个把细节当正经事的品牌。</p>
+      </div>
+      <div class="story-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=850&q=70" alt="开鲍小丫头养殖场里整齐排列的鲍鱼养殖笼与清澈海水" loading="lazy" width="850" height="680">
+        </figure>
+        <div>
+          <p>十几年前，创始人阿鲍还是个帮家里看摊的小丫头。她发现，同样一笼鲍鱼，开得干净利落的那一份，总会被客人多看一眼。于是她学着把每一只鲍鱼刷净、开口、去内脏，动作轻，心也静。后来摊子变成了小铺，小铺变成了品牌，<strong>开鲍小丫头</strong>四个字就留了下来。</p>
+          <p>今天的开鲍小丫头依旧保留着那股认真劲：只用当季成熟的活鲍，坚持低温暂养，包装上写明捕捞日期与海域。我们希望每位打开盒子的朋友，都能感受到那份被仔细对待过的新鲜。</p>
+          <ul class="story-list">
+            <li><strong>只做当季：</strong>避开产卵期，让每一只鲍鱼都饱满有弹性。</li>
+            <li><strong>低温暂养：</strong>上岸后 6 小时内进入恒温海水池，慢慢吐净细沙。</li>
+            <li><strong>手开工艺：</strong>开鲍小丫头的老师傅与小丫头们，一人一刀，不伤裙边。</li>
+            <li><strong>看得见的溯源：</strong>每份产品附带海域与批次信息，扫一扫就明白。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="spirit" class="bg-soft" aria-labelledby="spirit-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Spirit</span>
+        <h2 id="spirit-title">小丫头精神：鲜、细、慢、真</h2>
+        <p>这四个字，是开鲍小丫头对食材的态度，也是我们对待生活的方式。它们不写在墙上，而是落在每一次开鲍、每一份包装和每一句回答里。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">鲜</div>
+          <h3>鲜，是时间的短跑</h3>
+          <p>开鲍小丫头的鲜鲍从捕捞到发出控制在 36 小时内，全程冷链，不做长时间囤货。鲜不是形容词，是可以被计时的事情。</p>
+          <span class="tag">36 小时链路</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">细</div>
+          <h3>细，是手上的分寸</h3>
+          <p>开鲍时刀口偏一分，裙边就破；水温高一度，肉质就松。开鲍小丫头把这些细枝末节写进操作手册，也写进每个人的习惯里。</p>
+          <span class="tag">手开工艺标准</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">慢</div>
+          <h3>慢，是养殖的诚实</h3>
+          <p>鲍鱼急不得。开鲍小丫头坚持自然生长周期，不催不赶，让海流和潮汐去决定它该有的厚度与甜味。</p>
+          <span class="tag">自然生长周期</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">真</div>
+          <h3>真，是说话的底气</h3>
+          <p>产地、批次、品级全部说清楚，不夸大也不遮掩。开鲍小丫头希望顾客是因为了解而买，而不是因为被说服。</p>
+          <span class="tag">全程可溯源</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="bg-white" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Signature Selection</span>
+        <h2 id="products-title">开鲍小丫头招牌鲜鲍，按需挑选</h2>
+        <p>不同场景，需要不同的鲍。用下方标签筛选你此刻的用途，点一下爱心，就能把喜欢的款记在心里。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="home" type="button">家常小聚</button>
+        <button class="chip" data-filter="gift" type="button">节礼馈赠</button>
+        <button class="chip" data-filter="light" type="button">轻食尝鲜</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头家常装鲜鲍，整齐摆放在冰盘上的鲜活鲍鱼" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>小丫头家常装 · 六只鲜鲍</h3>
+            <p>中等个头，肉厚裙边完整，适合蒜蓉蒸、清汤涮。一盒刚好一家人围坐的量，开鲍小丫头已替你去壳洗净。</p>
+            <div class="product-meta">
+              <span class="price">¥ 128</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">326</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="gift">
+          <figure><img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头节礼装礼盒，内含精选大鲍与品牌卡片" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>开鲍节礼装 · 臻选四头鲍</h3>
+            <p>四头规格，厚身紧实，配礼盒与手写卡。开鲍小丫头保留完整壳形，送礼时打开即是海的气息。</p>
+            <div class="product-meta">
+              <span class="price">¥ 468</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">512</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头轻食装产品，鲍鱼切片与蔬菜摆盘搭配" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>轻食尝鲜装 · 鲍片两吃</h3>
+            <p>小规格鲜鲍切片，拌沙拉或快速汆烫都合适。开鲍小丫头的轻食线，为忙碌的午间留一点鲜。</p>
+            <div class="product-meta">
+              <span class="price">¥ 88</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">274</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头汤料组合，鲜鲍与清汤配料一同入锅" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>煲汤组合 · 鲍骨清汤包</h3>
+            <p>鲜鲍搭配鸡骨与瑶柱，慢炖两小时就是一碗好汤。开鲍小丫头把火候经验写进便签，照着做即可。</p>
+            <div class="product-meta">
+              <span class="price">¥ 158</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">389</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="gift">
+          <figure><img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头双拼礼盒，两只不同规格鲍鱼并排展示" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>双拼礼盒 · 大小搭配</h3>
+            <p>大鲍镇场、小鲍添趣，一盒两种吃法。开鲍小丫头为节日餐桌准备的双拼款，适合多口之家。</p>
+            <div class="product-meta">
+              <span class="price">¥ 328</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">441</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="light">
+          <figure><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=70" alt="开鲍小丫头即食鲜鲍小罐，办公室轻食场景" loading="lazy" width="700" height="481"></figure>
+          <div class="product-body">
+            <h3>即食小罐 · 原味鲜鲍</h3>
+            <p>开盖即食的常温小罐，通勤包里放一罐。开鲍小丫头保留原味，只用淡盐水锁鲜，不加多余调味。</p>
+            <div class="product-meta">
+              <span class="price">¥ 42</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="like-num">633</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">这个标签下暂时没有合适的鲜鲍，换个标签看看吧。</p>
+    </div>
+  </section>
+
+  <section id="news" class="bg-soft" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Fresh Journal</span>
+        <h2 id="news-title">开鲍小丫头的鲜事动态</h2>
+        <p>从潮间带到餐桌，我们把近期的新鲜事记在这里，让你知道手里的那只鲍鱼经历过什么。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬汛首批鲜鲍上岸</h3>
+          <p>今年冬汛水温稳定，鲍鱼肉质比往年更紧。开鲍小丫头首批冬汛鲜鲍已完成分拣，个头与甜度都达到预期。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>"小手开鲍"体验课第二季开课</h3>
+          <p>开鲍小丫头在体验馆开了第二季开鲍课，从辨识鲜度到开口手法，一节课让你看懂一只鲍鱼的好与不好。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>轻食即食罐完成口味微调</h3>
+          <p>根据两百位用户的反馈，开鲍小丫头下调了盐度，让原味罐更接近刚出锅的鲜。新批次已陆续上架。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>溯源标签升级为双码</h3>
+          <p>每份产品现在同时附有海域批次码与保鲜时间码，开鲍小丫头希望把"看得见的新鲜"做得更具体。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">关于开鲍小丫头，你可能想问</h2>
+        <p>点击问题展开答案。如果这里没有你想问的，欢迎在到店时直接和我们的开鲍师聊聊。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开鲍小丫头的鲜鲍收到后怎么保存？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议开箱后立刻冷藏，温度控制在 4℃ 左右，并用微湿的干净布覆盖，避免直接浸淡水。开鲍小丫头的包装上标有建议食用日期，通常冷藏三日内风味最佳；若当天不食用，也可按说明分装冷冻。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么开鲍小丫头坚持当季供应？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>鲍鱼在产卵期肉质会变薄、口感发松。开鲍小丫头选择避开这一时段，只供应生长饱满的个体，所以部分时段会出现暂时缺货，这是我们对品质的取舍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">开鲍和普通处理鲍鱼有什么不同？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>开鲍讲究下刀位置和力度：先沿壳缘分离，再完整取下裙边，最后去除内脏而不破坏腹足。开鲍小丫头的开鲍师需要经过至少三个月的练习，才能稳定达到细而不破的标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒可以定制卡片内容吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。开鲍小丫头的节礼装支持填写赠言，下单时在备注中写下想说的话即可，我们会用手写体卡片呈现，不额外收取费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">到店体验需要提前预约吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>体验馆的开鲍课为小班制，建议提前三到五天预约。日常参观与选购无需预约，营业时间内均可到店，开鲍小丫头的工作人员会为你介绍当日鲜鲍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="bg-soft" aria-labelledby="visit-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Visit Us</span>
+        <h2 id="visit-title">来开鲍小丫头体验馆，亲手开一只鲍</h2>
+        <p>看得见的海水、闻得到的咸味、摸得着的壳纹。我们相信，了解一只鲍鱼最好的方式，是亲手打开它。</p>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>体验馆信息</h3>
+          <ul class="visit-info">
+            <li><b>地址</b><span>海滨路 18 号 · 开鲍小丫头体验馆（临海一层）</span></li>
+            <li><b>营业</b><span>周二至周日 10:00 – 20:00，周一闭馆养护水池</span></li>
+            <li><b>课程</b><span>每周六 14:00「小手开鲍」体验课，每场 12 人</span></li>
+            <li><b>交通</b><span>公交 3 路、17 路至海滨路站，步行约 4 分钟</span></li>
+          </ul>
+          <div class="action-row">
+            <button class="btn btn-accent" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="bookBtn" type="button">预约开鲍课</button>
+          </div>
+        </div>
+        <figure class="visit-figure">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=850&q=70" alt="开鲍小丫头体验馆内景，木质长桌与临海落地窗" loading="lazy" width="850" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sub-title">
+    <div class="container">
+      <div class="newsletter">
+        <h2 id="sub-title">订阅开鲍小丫头的鲜事信</h2>
+        <p>每月一封，告诉你当季鲍鱼的状态、新的吃法灵感，以及体验馆的开课安排。不打扰，只在你可能想开一只鲍的时候出现。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="留下你的邮箱" autocomplete="email" required>
+          <button class="btn btn-accent" type="submit">订阅鲜事</button>
+        </form>
+        <p class="sub-note">开鲍小丫头尊重你的收件箱，随时可一键退订。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 id="footer-title">开鲍小丫头</h4>
+        <p>以鲜活鲍鱼与少女心意为核心的品牌，讲述开鲍小丫头的养殖、手开工艺与餐桌故事。愿每个人都能在自己的厨房里，开出一点海的味道。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul class="footer-links">
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#spirit">小丫头精神</a></li>
+          <li><a href="#products">招牌产品</a></li>
+          <li><a href="#news">鲜事动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#visit">到店体验</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#products">轻食尝鲜装</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开鲍小丫头 · 保留所有权利</span>
+      <span>本页内容与图片仅用于品牌展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约开鲍课</h3>
+    <p id="modalText">开鲍小丫头体验馆每周六 14:00 开课，每场 12 人。请致电或到店登记，我们会为你保留一只当日鲜鲍。</p>
+    <button class="btn btn-accent modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('.product');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      products.forEach(function(p){
+        var show = filter === 'all' || p.getAttribute('data-cat') === filter;
+        p.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.like-num');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      var value = parseInt(num.textContent, 10) || 0;
+      num.textContent = liked ? value + 1 : Math.max(0, value - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 预约弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var bookBtn = document.getElementById('bookBtn');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    bookBtn.focus();
+  }
+  bookBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，下月鲜事信见');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "开鲍小丫头",
+  "alternateName": "Kaibao Little Girl",
+  "url": "https://www.kaibaoxiaoyatou.example/",
+  "description": "开鲍小丫头是一个以鲜活鲍鱼与少女心意为核心的品牌，坚持当季供应、低温暂养与手开工艺，提供鲜鲍产品、节礼礼盒与到店开鲍体验。",
+  "foundingDate": "2014",
+  "slogan": "把一枚好鲍开成日常的小欢喜",
+  "knowsAbout": ["鲜活鲍鱼", "手开工艺", "低温暂养", "鲍鱼礼盒", "开鲍体验课"],
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.kaibaoxiaoyatou.example/about",
+    "https://www.kaibaoxiaoyatou.example/products"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开鲍小丫头",
+  "url": "https://www.kaibaoxiaoyatou.example/",
+  "inLanguage": "zh-CN",
+  "description": "开鲍小丫头品牌官网，介绍品牌故事、招牌鲜鲍产品、鲜事动态、常见问答与到店体验。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "开鲍小丫头"
+  }
+}
+</script>
+</body>
+</html>
